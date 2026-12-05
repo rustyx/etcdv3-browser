@@ -30,7 +30,7 @@
     "webpack": "^5.105.3"
   },
   "overrides": {
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "css-minimizer-webpack-plugin": "^5.0.1",
     "cssnano": "^6.1.2",
     "diff": "^5.2.1",
